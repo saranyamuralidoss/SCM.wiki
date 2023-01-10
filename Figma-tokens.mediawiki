@@ -3,7 +3,7 @@
     "dai": {
       "blue": {
         "b-500": {
-          "value": "#3D6C9E",
+          "value": "#ff0000","#3D6C9E
           "type": "color",
           "description": "Primary blue color for all actionable and CTA options"
         },
