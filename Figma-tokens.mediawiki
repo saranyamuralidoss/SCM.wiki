@@ -21,4 +21,5 @@
           "value": "#274F82",
           "type": "color",
           "description": "800 is darker tint used for dark spectrum for background colors"
-        },
+        },sdsdsdsd
+}
